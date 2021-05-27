@@ -1,0 +1,3 @@
+# | Olá pessoas compulsivas :shopping_cart:
+
+Bem-vindos ao Wiki do GGTEAM. A proposta dessa secção é apresentar a documentação, motivação e desenvolvimento de se criar um e-commerce baseado na linguagem programação Java, onde vai ser relatado todo percurso e desafios encontrados para chegar no modelo semelhante a um marketplace. Consulte a barra lateral (à direita) para obter detalhes sobre o projeto.
