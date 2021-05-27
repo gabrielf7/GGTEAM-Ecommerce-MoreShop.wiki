@@ -1,0 +1,1 @@
+© 2021 - 2030 Todos os direitos são reservados. GGTEAM é o projeto desenvolvido para criação do e-commerce fictício chamado de MoreShop.
