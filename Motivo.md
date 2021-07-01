@@ -2,9 +2,9 @@ A aplicação foi realizada baseada em duas etapas de requisitos, com o intuito 
 
 ### 1° Etapa:
 
-1. Cadastro do Cliente (o próprio cliente deverá fazer seu cadastro)contendo ao menos 6 campos de dados do cliente(nome, cpf e etc);
+1. Cadastro do Cliente(o próprio cliente deverá fazer seu cadastro) contendo ao menos 6 campos de dados do cliente(nome, cpf e etc);
 2. Área de Administrador para cadastro de Produto;
-3. Cadastro do Produto com ao menos 5 campos de dados (nome, status, preço e etc.);
+3. Cadastro do Produto com ao menos 5 campos de dados(nome, status, preço e etc.);
 4. Cadastro de Categoria.
 
 (Essas são as funções obrigatórias do projeto para primeira etapa)
